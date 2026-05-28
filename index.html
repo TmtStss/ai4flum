@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI4FLUM — Artificial Intelligence for Forest Land Use Mapping</title>
+  <meta name="description" content="AI4FLUM develops AI methods, reusable models and open-source tools to support forest land use assessment and mapping from expert-based FRA reference data." />
+  <style>
+    :root{--green:#4f7f44;--dark:#172319;--muted:#5d695e;--line:#dfe7dd;--soft:#f5f8f3;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--dark);background:linear-gradient(180deg,#f8fbf6 0,#fff 40%);line-height:1.55} a{color:var(--green);text-decoration:none} a:hover{text-decoration:underline}.wrap{max-width:980px;margin:auto;padding:34px 22px}.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center;padding:36px 0 26px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--green);font-size:.78rem;font-weight:700}.hero h1{font-size:clamp(2rem,5vw,4.3rem);line-height:1.02;margin:.35rem 0 1rem}.lead{font-size:1.15rem;color:var(--muted);max-width:66ch}.miniatures{margin:0;width:100%;border-radius:24px;background:white;border:1px solid var(--line);padding:18px;box-shadow:0 14px 40px rgba(32,60,29,.09)}.miniatures img{display:block;width:100%;height:auto;border-radius:14px}.miniatures figcaption{margin-top:10px;font-size:.9rem;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.btn{display:inline-flex;align-items:center;border:1px solid var(--line);background:white;border-radius:999px;padding:10px 15px;font-weight:650}.btn.primary{background:var(--green);color:white;border-color:var(--green)}section{padding:28px 0;border-top:1px solid var(--line)}h2{font-size:1.55rem;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 28px rgba(32,60,29,.05)}.card h3{margin:.1rem 0 .45rem;font-size:1.05rem}.card p,.card ul{margin:.25rem 0;color:var(--muted)}ul{padding-left:1.1rem}.partners{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.logo-card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;min-height:118px;padding:14px;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 28px rgba(32,60,29,.05)}.logo-card img{display:block;max-width:100%;max-height:58px;object-fit:contain}.logo-card span{font-size:.88rem;line-height:1.2;text-align:center;color:var(--muted);font-weight:650}.people{columns:2;max-width:820px}.note{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:18px;color:var(--muted)}footer{padding:30px 0;color:var(--muted);font-size:.95rem}@media(max-width:760px){.hero,.grid,.partners{grid-template-columns:1fr}.people{columns:1}.hero{padding-top:12px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div>
+        <div class="eyebrow">AI4FLUM</div>
+        <h1>Artificial Intelligence for Forest Land Use Mapping</h1>
+        <p class="lead">AI4FLUM develops practical AI methods to support forest land use assessment and mapping from expert-interpreted FAO FRA Remote Sensing Survey reference data.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/TmtStss/fluc">FLUC package</a>
+          <a class="btn" href="https://huggingface.co/TmtStss/FLUC-16">FLUC-16 model</a>
+          <a class="btn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6228675">Preprint</a>
+        </div>
+      </div>
+      <figure class="miniatures">
+        <img src="img/16class.png" alt="The 16 land use classes used by FLUC-16."/>
+        <figcaption>The 16 land use classes used by FLUC-16. Graphic design by Julia Kressirer.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>What the initiative does</h2>
+      <p>AI4FLUM investigates how artificial intelligence can emulate expert interpretation of forest and other land uses while explicitly accounting for annotation uncertainty. The work focuses on reusable models, open-source code, and demonstration workflows that can support future forest monitoring, reporting, and quality-control activities.</p>
+    </section>
+
+    <section>
+      <h2>Key outputs</h2>
+      <div class="grid">
+        <article class="card"><h3>FLUC package</h3><p>Open-source Python code for inference with the FLUC-16 model, including prediction probabilities and Shannon entropy.</p></article>
+        <article class="card"><h3>FLUC-16 model</h3><p>A global 16-class forest land use classifier trained on more than 400,000 FRA 2020 RSS expert-annotated plots.</p></article>
+        <article class="card"><h3>Scientific paper</h3><p>Preprint available online; manuscript currently in revision at <em>Remote Sensing of Environment</em>.</p></article>
+        <article class="card"><h3>Uncertainty-aware</h3><p>Model entropy used to identify uncertain plots and select them for further review or active learning.</p></article>
+        <article class="card"><h3>FRA 2025 RSS QC</h3><p>Predictions and uncertainty estimates to support quality-control activities around the FRA 2025 RSS.</p></article>
+        <article class="card"><h3>Demonstration mapping</h3><p>Prototype workflows for country-scale and global wall-to-wall forest land use mapping.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Next steps</h2>
+      <div class="note">Future work focuses on producing the first global map of Forest and other land uses from a model trained on FRA 2025 RSS data, releasing reusable model and code resources for end users, and enabling countries and partners to apply, adapt, and further train forest land use models in operational workflows.</div>
+    </section>
+
+    <section>
+      <h2>Partners and people</h2>
+      <div class="partners">
+        <div class="logo-card"><img src="img/gfz_logo.jpg" alt="GFZ Helmholtz Centre for Geosciences logo" /><span>GFZ Helmholtz Centre for Geosciences</span></div>
+        <div class="logo-card"><img src="img/esa_logo.jpg" alt="ESA logo" /><span>European Space Agency</span></div>
+        <div class="logo-card"><img src="img/fao_logo.png" alt="FAO logo" /><span>Food and Agriculture Organization of the United Nations</span></div>
+        <div class="logo-card"><img src="img/jrc_logo.jpg" alt="EC JRC logo" /><span>European Commission Joint Research Centre</span></div>
+        <div class="logo-card"><img src="img/inria_logo.jpg" alt="Inria logo" /><span>Inria</span></div>
+      </div>
+      <ul class="people">
+        <li>Timothée Stassin</li><li>Diego Marcos</li><li>Simon Besnard</li><li>Pallavi Jain</li><li>Erica Lupi</li><li>Valeria Contessa</li><li>Pedro Vivar</li><li>Viola Heinrich</li><li>Daniela Requena Suarez</li><li>Adolfo Kindgard</li><li>Erik Lindquist</li><li>Xavier De Lamo</li><li>Anne Branthomme</li><li>René Colditz</li><li>Frédéric Achard</li><li>Inge Jonckheere</li><li>Anssi Pekkarinen</li><li>Martin Herold</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p><strong>Dr. Timothée Stassin</strong><br />GFZ Helmholtz Centre for Geosciences<br /><a href="mailto:timothee.stassin@gfz.de">timothee.stassin@gfz.de</a></p>
+    </section>
+
+    <footer>AI4FLUM — Artificial Intelligence for Forest Land Use Mapping. Funded by ESA (Ref: 400144856_24_I-DT-bgh AI4FLUM).</footer>
+  </main>
+</body>
+</html>
